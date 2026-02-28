@@ -155,7 +155,3 @@ Contributions are welcome.
 ## Security
 
 Please avoid opening public issues for sensitive vulnerabilities. Prefer private disclosure to maintainers.
-
-## License
-
-Choose and add a license file (for example, MIT) before publishing publicly.
